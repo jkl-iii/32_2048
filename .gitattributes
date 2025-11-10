@@ -1,0 +1,14 @@
+# 设置所有文本文件的换行符处理方式
+* text=auto
+
+# 明确指定某些文件类型的处理方式
+*.c text
+*.h text
+*.md text
+*.gitignore text
+
+# 设置换行符样式
+*.c eol=crlf
+*.h eol=crlf
+*.md eol=crlf
+.gitignore eol=crlf

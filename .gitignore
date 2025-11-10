@@ -1,0 +1,32 @@
+# Keil uVision project files
+*.uvprojx
+*.uvguix.*
+*.uvoptx
+*.uvproj
+*.uvopt
+*.uvgui.*
+
+# Build directories
+Objects/
+Listings/
+DebugConfig/
+
+# IDE settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+
+# Flash storage files (if any)
+*.bin
+*.hex
+*.elf
+
+# Backup files
+*~
